@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  background:#ffb6d9;
+  text-align:center;
+  font-family:Arial;
+  color:white;
+  overflow:hidden;
+}
+
+/* GIF pequeño */
+.tenor-gif-embed{
+  width:150px !important;
+  margin:auto;
+}
+
+h1{
+  font-size:26px;
+}
+
+button,a{
+  padding:12px 25px;
+  border-radius:15px;
+  font-size:16px;
+  margin:10px;
+  border:none;
+  cursor:pointer;
+  text-decoration:none;
+}
+
+#yes{
+  background:#ff2e63;
+  color:white;
+}
+
+#no{
+  background:#555;
+  color:white;
+  position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ✅ NUEVO GIF -->
+<div class="tenor-gif-embed"
+     data-postid="10953966609281783673"
+     data-share-method="host"
+     data-aspect-ratio="0.756881">
+</div>
+
+<h1>ya pooooo di que sí 😭💖</h1>
+
+<a id="yes" href="si.html">Sí 💕</a>
+<button id="no">No😭 </button>
+
+<!-- ✅ SCRIPT CORRECTO DE TENOR -->
+<script async src="https://tenor.com/embed.js"></script>
+
+<script>
+const no=document.getElementById("no");
+
+no.onmouseover=no.ontouchstart=function(){
+  no.style.left=Math.random()*300+"px";
+  no.style.top=Math.random()*300+"px";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  background:#ffb6d9;
+  text-align:center;
+  font-family:Arial;
+  color:white;
+  overflow:hidden;
+}
+
+.tenor-gif-embed{
+  width:150px !important;
+  margin:auto;
+}
+
+h1{
+  font-size:32px;
+  margin-top:20px;
+}
+
+/* confeti */
+.confeti{
+  position:fixed;
+  font-size:22px;
+  animation:fall 3s linear infinite;
+}
+
+@keyframes fall{
+  0%{top:-10%;opacity:1}
+  100%{top:110%;opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<div class="tenor-gif-embed"
+     data-postid="10778121348303374628"
+     data-share-method="host"
+     data-aspect-ratio="1">
+</div>
+
+<h1>VAMOOOOO 💖<br>LA AMO MUCHO MUCHO MUCHO 😭💕</h1>
+
+<script async src="https://tenor.com/embed.js"></script>
+
+<script>
+setInterval(()=>{
+  const c=document.createElement("div");
+  c.className="confeti";
+  c.innerHTML="💖";
+  c.style.left=Math.random()*100+"%";
+  document.body.appendChild(c);
+  setTimeout(()=>c.remove(),3000);
+},200);
+</script>
+
+</body>
+</html>
